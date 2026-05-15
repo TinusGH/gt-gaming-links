@@ -144,11 +144,38 @@ a {
   letter-spacing: -0.02em;
 }
 
+.handle {
+  margin: -6px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+}
+
 .subtitle {
   margin: 0;
   color: var(--text-dim);
   font-size: 15px;
   max-width: 420px;
+}
+
+.rainbow {
+  background: linear-gradient(
+    90deg,
+    #ff2e3a, #ff8a00, #ffd200, #38e06a,
+    #2ec4ff, #8a5cff, #ff2e3a
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  animation: rainbow-shift 6s linear infinite;
+}
+
+@keyframes rainbow-shift {
+  to { background-position: 200% center; }
 }
 
 /* ---- Sections ---- */
